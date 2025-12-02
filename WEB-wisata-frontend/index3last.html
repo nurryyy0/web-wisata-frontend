@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Wisata Jawa Timur</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <div class="logo"><span>JT</span></div>
+    <div class="title">
+      <h1>Wisata Jawa Timur</h1>
+      <p>by Nurry Nurul Naomi</p>
+    </div>
+  </div>
+  <div class="controls">
+    <div class="search" role="search">
+      <svg width="18" height="18" viewBox="0 0 24 24"><path d="M21 21l-4.35-4.35" stroke="#133044" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="11" cy="11" r="6" stroke="#133044" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></circle></svg>
+      <input id="search" placeholder="Cari tempat wisata sesuka">
+    </div>
+    <select id="kategori" class="select">
+      <option value="all">Semua Kategori</option>
+      <option value="alam">Alam</option>
+      <option value="modern">Modern</option>
+      <option value="adventure">Adventure</option>
+      <option value="edukasi">Edukasi</option>
+    </select>
+  </div>
+</header>
+
+<main class="main">
+  <div class="header-row">
+    <div>
+      <h2 class="section-title">Daftar Tempat Wisata</h2>
+      <p style="margin:4px 0 0;color:var(--muted); font-size:13px">destinasi favorit di Jawa Timur</p>
+    </div>
+    <div class="badge">Menampilkan <span id="count">0</span> destinasi</div>
+  </div>
+
+  <section id="list" class="grid"></section>
+  <p id="notfound" class="empty" style="display:none; margin-top:18px">Wisata tidak ditemukan</p>
+
+  <section style="margin-top:28px">
+    <h3 style="margin:0 0 12px">Tempat Wisata Favorite Saya</h3>
+    <div id="favorites" class="fav-grid"></div>
+  </section>
+</main>
+
+<div id="modal" class="modal">
+  <div class="dialog">
+    <div class="left">
+      <button class="close" id="close">×</button>
+      <img id="modal-img" src="">
+    </div>
+    <div class="right">
+      <h2 id="modal-title">Judul</h2>
+      <p id="modal-lokasi" style="color:var(--muted); margin-top:0">Lokasi</p>
+      <p id="modal-desc" style="flex:1; line-height:1.5;">Deskripsi</p>
+      <div style="display:flex; gap:8px; align-items:center">
+        <button class="btn detail" id="modal-fav">Tambah ke Favorite</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="scripts.js"></script>
+</body>
+</html>
